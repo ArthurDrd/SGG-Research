@@ -1,0 +1,75 @@
+
+# ==========================================
+# Scene Graph Generation Research
+# Experiment configuration
+# ==========================================
+
+project:
+  name: "SGG-Research"
+  seed: 42
+
+# ------------------------------------------
+# Dataset
+# ------------------------------------------
+
+dataset:
+  images_dir: "data/images"
+  annotations_dir: "data/annotations"
+
+  objects_vocabulary: "data/objects_vocabulary.json"
+  predicates_vocabulary: "data/predicates_vocabulary.json"
+
+# ------------------------------------------
+# Models
+# ------------------------------------------
+
+models:
+  reltr:
+    enabled: true
+    inference_script: "models/reltr/inference.py"
+    python_executable: "models/reltr/.venv-reltr/bin/python"
+    checkpoint: "models/reltr/reltr_source/ckpt/checkpoint0149.pth"
+    output_dir: "results/reltr"
+
+  qwen:
+    enabled: true
+    inference_script: "models/qwen/inference.py"
+    python_executable: "models/qwen/.venv-qwen/bin/python"
+    model_name: "Qwen/Qwen2.5-VL-3B-Instruct"
+    output_dir: "results/qwen"
+
+# ------------------------------------------
+# Processing
+# ------------------------------------------
+
+processing:
+  label_mapping: "processing/label_mapping.json"
+  normalization_output: "results/normalized"
+
+# ------------------------------------------
+# Evaluation
+# ------------------------------------------
+
+evaluation:
+  matching_output: "results/matched"
+  metrics_output: "results/metrics"
+  comparison_output: "results/comparison"
+
+  k_values: [1, 5, 10, 20, 50, 100]
+
+  strict_matching: true
+  use_bounding_boxes: false
+
+# ------------------------------------------
+# Execution
+# ------------------------------------------
+
+execution:
+  run_reltr: true
+  run_qwen: true
+  run_normalization: true
+  run_matching: true
+  run_metrics: true
+  run_comparison: true
+  run_visualization: true
+  overwrite_results: false

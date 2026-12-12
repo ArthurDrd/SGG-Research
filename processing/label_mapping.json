@@ -1,0 +1,10 @@
+{
+  "objects": {
+    "man": "person",
+    "people": "person"
+  },
+  "predicates": {
+    "wears": "wearing",
+    "under": "below"
+  }
+}

@@ -1,0 +1,28 @@
+
+{
+  "categories": {
+    "physical_interaction": [
+      "holding",
+      "carrying",
+      "touching",
+      "pointing at"
+    ],
+    "clothing_and_posture": [
+      "wearing",
+      "sitting on",
+      "standing on",
+      "lying on"
+    ],
+    "spatial_relationships": [
+      "above",
+      "below",
+      "behind",
+      "in front of",
+      "next to"
+    ],
+    "containment_and_support": [
+      "on",
+      "inside"
+    ]
+  }
+}

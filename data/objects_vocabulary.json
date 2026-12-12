@@ -1,0 +1,69 @@
+
+{
+  "categories": {
+    "living_beings": [
+      "person",
+      "animal",
+      "horse",
+      "dog",
+      "cat",
+      "bird"
+    ],
+    "clothing_and_accessories": [
+      "hat",
+      "cloth",
+      "coat",
+      "dress",
+      "shirt",
+      "shoes",
+      "gloves",
+      "jewelry"
+    ],
+    "furniture": [
+      "table",
+      "chair",
+      "bench",
+      "bed",
+      "sofa",
+      "cabinet"
+    ],
+    "containers_and_objects": [
+      "jar",
+      "glass",
+      "bottle",
+      "cup",
+      "bowl",
+      "plate",
+      "basket",
+      "box",
+      "book",
+      "pipe",
+      "candle",
+      "lamp",
+      "mirror",
+      "weapon",
+      "tool"
+    ],
+    "nature_and_environment": [
+      "tree",
+      "flower",
+      "plant",
+      "mountain",
+      "river",
+      "building",
+      "window",
+      "door",
+      "sky"
+    ],
+    "food": [
+      "bread",
+      "fruit",
+      "vegetable",
+      "meat",
+      "fish"
+    ],
+    "other": [
+      "unknown_object"
+    ]
+  }
+}
